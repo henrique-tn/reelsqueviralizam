@@ -4,8 +4,8 @@
 // Atributos que este arquivo preenche (servem para qualquer seção):
 //   [data-preco="pacote"]          preço do pacote na data ("R$ 147" na Black, "R$ 97" depois)
 //   [data-preco-cheio]             preço do pacote depois da Black ("R$ 97")
-//   [data-preco-produto="<chave>"] preço avulso de um produto ("R$ 97")
-//   [data-soma]                    soma dos avulsos ativos ("R$ 462")
+//   [data-preco-produto="<chave>"] preço avulso de um produto ("R$ 47")
+//   [data-soma]                    soma dos avulsos ativos ("R$ 329")
 //   [data-desconto]                quanto o pacote sai mais barato que a soma, com o % ("74%")
 //   [data-dia-fim]                 o último dia da Black ("30/11")
 //   [data-contador]                quanto falta ("12d 11:59:47"); ="dias", "horas", "min" ou "seg" dá só a parte

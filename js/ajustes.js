@@ -9,6 +9,7 @@ export const AJUSTES = {
   pacote: { nome: 'Pacote completo', black: 147, cheio: 97 },
 
   // Os produtos, na ordem da vitrine. `ativo: false` tira o produto da tabela, da soma e do pacote.
+  // Avulsos a R$ 47 cada desde 14/12/2026 (eram 67 e 97). O preço muda aqui e na Kiwify, primeiro lá.
   produtos: [
     {
       chave: 'ideias', n: '01', nome: 'Ideias que Prendem',
@@ -18,7 +19,7 @@ export const AJUSTES = {
         'Usa as receitas de assunto que mais prenderam no método.',
         'Entrega cada ideia já com a primeira frase do vídeo.',
       ],
-      roda: 'No chat do Claude', preco: 67, ativo: true,
+      roda: 'No chat do Claude', preco: 47, ativo: true,
     },
     {
       chave: 'roteiro', n: '02', nome: 'Roteiro de 3 Aberturas',
@@ -28,7 +29,7 @@ export const AJUSTES = {
         'Três aberturas, cada uma com um tipo de gancho.',
         'Lista dos fatos com a fonte, antes de você gravar.',
       ],
-      roda: 'No chat do Claude', preco: 97, ativo: true,
+      roda: 'No chat do Claude', preco: 47, ativo: true,
     },
     {
       chave: 'motion', n: '03', nome: 'Kit de Motion',
@@ -38,7 +39,7 @@ export const AJUSTES = {
         '26 efeitos sonoros e 4 trilhas prontos para usar.',
         'Vídeo final em Full HD, no formato 9:16.',
       ],
-      roda: 'No Claude Code, no computador', preco: 97, ativo: true,
+      roda: 'No Claude Code, no computador', preco: 47, ativo: true,
     },
     {
       chave: 'revisor', n: '04', nome: 'Revisor de 8 Notas',
@@ -48,7 +49,7 @@ export const AJUSTES = {
         'Aponta o que deixa o vídeo com cara de IA.',
         'Separa o que trava o post do que é só polimento.',
       ],
-      roda: 'No chat do Claude, com prints do vídeo', preco: 67, ativo: true,
+      roda: 'No chat do Claude, com prints do vídeo', preco: 47, ativo: true,
     },
     {
       chave: 'carrossel', n: '05', nome: 'Kit de Carrossel',
@@ -58,7 +59,7 @@ export const AJUSTES = {
         'Capa de até 6 palavras e lâmina de resumo.',
         'Numeração e o seu @ em todas as lâminas.',
       ],
-      roda: 'No Claude Code, no computador', preco: 67, ativo: true,
+      roda: 'No Claude Code, no computador', preco: 47, ativo: true,
     },
     {
       chave: 'postar', n: '06', nome: 'Postar e Crescer',
@@ -68,7 +69,7 @@ export const AJUSTES = {
         '5 hashtags de alto volume do assunto.',
         'Lê os números do post e diz o que mudar.',
       ],
-      roda: 'No chat do Claude', preco: 67, ativo: true,
+      roda: 'No chat do Claude', preco: 47, ativo: true,
     },
     {
       // Fica fora do pacote e da tabela até os três testes do módulo 6 (ebook/00-sumario.md).
@@ -79,7 +80,7 @@ export const AJUSTES = {
         'O vídeo de 5 milhões, frase por frase.',
         'Um caminho sem instalar nada.',
       ],
-      roda: 'PDF', preco: 67, ativo: true,
+      roda: 'PDF', preco: 47, ativo: true,
     },
   ],
 
