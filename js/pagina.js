@@ -2,8 +2,8 @@
 // o botão fixo do celular e a chave de som. Os números saem de ajustes.js; as contas, de oferta.js.
 //
 // Atributos que este arquivo preenche (servem para qualquer seção):
-//   [data-preco="pacote"]          preço do pacote na data ("R$ 147" na Black, "R$ 297" depois)
-//   [data-preco-cheio]             preço do pacote depois da Black ("R$ 297")
+//   [data-preco="pacote"]          preço do pacote na data ("R$ 147" na Black, "R$ 97" depois)
+//   [data-preco-cheio]             preço do pacote depois da Black ("R$ 97")
 //   [data-preco-produto="<chave>"] preço avulso de um produto ("R$ 97")
 //   [data-soma]                    soma dos avulsos ativos ("R$ 462")
 //   [data-desconto]                quanto o pacote sai mais barato que a soma, com o % ("74%")

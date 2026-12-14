@@ -5,7 +5,8 @@ export const AJUSTES = {
   // A Black acaba aqui. Depois disso o pacote passa ao preço cheio, e a faixa e os contadores somem.
   fimDaBlack: '2026-11-30T23:59:59-03:00',
 
-  pacote: { nome: 'Pacote completo', black: 147, cheio: 297 },
+  // `cheio` é o preço que vale hoje: R$ 97 fixo desde 09/12/2026 (era 297). `black` só valeu até a data acima.
+  pacote: { nome: 'Pacote completo', black: 147, cheio: 97 },
 
   // Os produtos, na ordem da vitrine. `ativo: false` tira o produto da tabela, da soma e do pacote.
   produtos: [
